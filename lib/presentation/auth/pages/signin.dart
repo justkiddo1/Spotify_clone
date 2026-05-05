@@ -8,7 +8,7 @@ import 'package:spotify_clone/presentation/auth/pages/signup.dart';
 
 import '../../../domain/usecases/auth/signin.dart';
 import '../../../service_locator.dart';
-import '../../root/pages/root.dart';
+import '../../home/pages/home.dart';
 
 class SigninPage extends StatelessWidget {
   SigninPage({super.key});
@@ -27,10 +27,7 @@ class SigninPage extends StatelessWidget {
       body: SingleChildScrollView(
         padding: const EdgeInsets.symmetric(vertical: 50, horizontal: 30),
         child: SingleChildScrollView(
-          padding:const EdgeInsets.symmetric(
-            vertical: 50,
-            horizontal: 30
-          ),
+          padding: const EdgeInsets.symmetric(vertical: 50, horizontal: 30),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
@@ -57,7 +54,7 @@ class SigninPage extends StatelessWidget {
                       Navigator.pushAndRemoveUntil(
                         context,
                         MaterialPageRoute(
-                          builder: (BuildContext context) => const RootPage(),
+                          builder: (BuildContext context) => const HomePage(),
                         ),
                         (route) => false,
                       );
@@ -68,7 +65,7 @@ class SigninPage extends StatelessWidget {
               ),
             ],
           ),
-        )
+        ),
       ),
     );
   }

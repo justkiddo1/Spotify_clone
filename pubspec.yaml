@@ -41,7 +41,9 @@ dependencies:
   firebase_core:
   firebase_auth:
   get_it: 
-  dartz: 
+  dartz:
+  cloud_firestore:
+  just_audio:
 
 dev_dependencies:
   flutter_test:

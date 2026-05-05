@@ -3,6 +3,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:spotify_clone/core/configs/assets/app_vectors.dart';
 import 'package:spotify_clone/main.dart';
+import 'package:spotify_clone/presentation/intro/pages/get_startted.dart';
 
 class SplashPage extends StatefulWidget {
   const SplashPage({super.key});
@@ -15,6 +16,7 @@ class _SplashPageState extends State<SplashPage> {
   @override
   void initState() {
     super.initState();
+    redirect();
   }
 
   @override
@@ -26,7 +28,7 @@ class _SplashPageState extends State<SplashPage> {
     await Future.delayed(Duration(seconds: 2));
     Navigator.pushReplacement(
       context,
-      MaterialPageRoute(builder: (BuildContext context) => MyApp()),
+      MaterialPageRoute(builder: (BuildContext context) => GetStarttedPage()),
     );
   }
 }

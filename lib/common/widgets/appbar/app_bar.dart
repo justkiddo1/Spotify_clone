@@ -3,7 +3,9 @@ import 'package:spotify_clone/common/helpers/is_dark_mode.dart';
 
 class BasicAppbar extends StatelessWidget implements PreferredSizeWidget {
   final Widget? title;
-  const BasicAppbar({this.title, super.key});
+  final Widget? action;
+  final bool hideBack;
+  const BasicAppbar({this.title,this.action,this.hideBack = false, super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -13,7 +15,10 @@ class BasicAppbar extends StatelessWidget implements PreferredSizeWidget {
       elevation: 0,
       centerTitle: true,
       title: title ?? const Text(''),
-      leading: IconButton(
+      actions: [
+        action ?? Container()
+      ],
+      leading: hideBack ? null : IconButton(
         onPressed: () {
           Navigator.pop(context);
         },
